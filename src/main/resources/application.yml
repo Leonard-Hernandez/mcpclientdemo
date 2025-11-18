@@ -1,0 +1,17 @@
+server:
+  port: 8086
+
+spring:
+    application:
+        name: mcpclient
+    ai:
+        openai:
+            api-key: ${openai-key} 
+        mcp:
+            client:
+                sse:
+                    connections:
+                        transacionmcp:
+                            url: http://localhost:8080/sse
+                toolcallback:
+                    enabled: true 
